@@ -114,6 +114,12 @@ Developing practical, structured labs that help learners build technical skills 
 
 ---
 
+🎯 **Currently Preparing for:** HashiCorp Certified: Terraform Associate (004)
+
+📘 [Terraform CLI & Core Workflow Cheat Sheet](https://gist.github.com/srdangat/04cc96ba78bcf5c732f682e5819b01fd)
+
+---
+
 ## 💼 Experience
 
 | Role | Company | Period |
